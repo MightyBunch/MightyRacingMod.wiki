@@ -13,7 +13,7 @@ To create a start-finish line, place a command block at the desired location and
 
 Here, `[targets]` represents all players for whom you want the passage through the start-finish line to be counted. How to identify which racers are passing through it? It's straightforward. For example, you can use `@a[dx=10,dy=5,dz=5]`. This means that all players (`@a`) within a specific area are targeted to execute the command:
 ![Unnamed](https://github.com/MightyBunch/MightyRacingMod/assets/117296149/dc79bf8e-a9f4-44d6-9fe5-926a2cb46e35)
-If you don't understand this or need more information, you can refer to the (Target Selectors)[https://minecraft.fandom.com/wiki/Target_selectors] on the Minecraft Wiki.
+If you don't understand this or need more information, you can refer to the [Target Selectors](https://minecraft.fandom.com/wiki/Target_selectors) on the Minecraft Wiki.
 `[number]` indicates which sector you need to pass for your lap to be counted. This is done to prevent shortcutting the track. For example, if you set the number to 9, only when a player passes through all 9 sectors will their lap be counted. Conversely, if set to 1, passing through just 1 sector will suffice.
 So, the final command in the command block might look like this:
 ```
@@ -145,4 +145,4 @@ Then their nickname displayed on the scoreboard will become "VER".
 
 ##
 
-That's all! If you have any questions, feel free to ask them in the (Issues)[https://github.com/MightyBunch/MightyRacingMod/issues] section.
+That's all! If you have any questions, feel free to ask them in the [Issues](https://github.com/MightyBunch/MightyRacingMod/issues) section.
