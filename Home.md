@@ -48,7 +48,7 @@ To create the exit line, use the command for a lap but replace "lap" with "pitex
 
 ## RACESTATUS
 
-With [track] covered, let's move on to the [system] commands. You can either create separate command blocks with buttons for players to use, or input them manually, but all are accessible only if your permission level is >= 2 (similar to [track] commands).
+With `[track]` covered, let's move on to the `[system]` commands. You can either create separate command blocks with buttons for players to use, or input them manually, but all are accessible only if your permission level is >= 2 (similar to `[track]` commands).
 ```
 /mightyracing system racestatus [status] ...
 ```
@@ -66,7 +66,7 @@ This is the default mode where nothing happens.
 /mightyracing system racestatus practice [trackname]
 ```
 
-In this mode, players can practice driving around the track freely. The times set by players are saved across free practices, so when you stop it and start again, or stop server and start again, times will be loaded from memory. The scoreboard displays the best times of all drivers. '[trackname]' is the name of your track. After entering this command, all times set during practice will be associated with this track. It's necessary for the mod to distinguish times set on one track from times set on another.
+In this mode, players can practice driving around the track freely. The times set by players are saved across free practices, so when you stop it and start again, or stop server and start again, times will be loaded from memory. The scoreboard displays the best times of all drivers. `[trackname]` is the name of your track. After entering this command, all times set during practice will be associated with this track. It's necessary for the mod to distinguish times set on one track from times set on another.
 ```
 /mightyracing system racestatus practice Monza
 ```
@@ -76,7 +76,7 @@ In this mode, players can practice driving around the track freely. The times se
 /mightyracing system racestatus quali [minutes]
 ```
 
-In this mode, players attempt to set a time within a specified period. [minutes] determines the duration of the qualification session. The scoreboard displays the times of the drivers and their positions relative to the times. Once the qualification session ends, players are given the opportunity to finish the lap they are currently on, and upon completion of this lap, the driver is considered to have finished. When all drivers finish, the qualification session will end.
+In this mode, players attempt to set a time within a specified period. `[minutes]` determines the duration of the qualification session. The scoreboard displays the times of the drivers and their positions relative to the times. Once the qualification session ends, players are given the opportunity to finish the lap they are currently on, and upon completion of this lap, the driver is considered to have finished. When all drivers finish, the qualification session will end.
 ```
 /mightyracing system racestatus quali 10
 ```
@@ -93,7 +93,7 @@ This is necessary to allow drivers to prepare before the start of the qualificat
 /mightyracing system racestatus racing [laps]
 ```
 
-In this mode, drivers compete against each other on the track for several laps, the number of which is specified in '[laps]'. The scoreboard displays the positions of the drivers and how many laps and sectors they have completed (the more laps and sectors completed, the higher they are in the table). Additionally, the player with the fastest lap of the race is highlighted in purple, and when any driver sets the fastest lap, a message is displayed in the chat for all drivers to see.
+In this mode, drivers compete against each other on the track for several laps, the number of which is specified in `[laps]`. The scoreboard displays the positions of the drivers and how many laps and sectors they have completed (the more laps and sectors completed, the higher they are in the table). Additionally, the player with the fastest lap of the race is highlighted in purple, and when any driver sets the fastest lap, a message is displayed in the chat for all drivers to see.
 ```
 /mightyracing system racestatus racing 50
 ```
@@ -109,7 +109,7 @@ Similarly to the qualification, there is an additional command to start the race
 /mightyracing system status [targets] [driver/normal]
 ```
 
-This command is used to designate a player as a driver or exclude them from the drivers. Only drivers participate in free practice, qualification, and grand prix, and accordingly, only they are displayed on the scoreboard. A player can be assigned as a driver only during FREE PRACTICE or OFFLINE. A driver can be removed at any time. '[targets]' denotes whom to designate as a driver/remove from drivers.
+This command is used to designate a player as a driver or exclude them from the drivers. Only drivers participate in free practice, qualification, and grand prix, and accordingly, only they are displayed on the scoreboard. A player can be assigned as a driver only during FREE PRACTICE or OFFLINE. A driver can be removed at any time. `[targets]` denotes whom to designate as a driver/remove from drivers.
 
 For convenience, this command can be inserted into a command block. To assign a player as a driver:
 ```
@@ -127,7 +127,7 @@ To remove them from drivers:
 ```
 
 This command allows you to delete the best FREE PRACTICE time from memory for a driver.
-'[targets]' specifies for whom to reset the time. '[trackname]' indicates on which track to reset the time for the driver. The player must be a driver to have the ability to reset their time.
+`[targets]` specifies for whom to reset the time. `[trackname]` indicates on which track to reset the time for the driver. The player must be a driver to have the ability to reset their time.
 For convenience, this command can be inserted into a command block.
 ```
 /mightyracing sistem timereset @p Monza
@@ -140,7 +140,7 @@ In this mod, instead of real player usernames, 3-character nicknames are used, s
 /mightyracing name [name]
 ```
 
-Any player can use this command, unlike all other commands, it does not require special permissions. However, the player must be a driver to use it, and they can only do so during racestatus OFFLINE. '[name]' indicates the specific nickname to be assigned to the player. Nicknames cannot be shorter than 3 characters, and if more characters are entered, they will be automatically truncated. Additionally, all letters are automatically converted to uppercase.
+Any player can use this command, unlike all other commands, it does not require special permissions. However, the player must be a driver to use it, and they can only do so during racestatus OFFLINE. `[name]` indicates the specific nickname to be assigned to the player. Nicknames cannot be shorter than 3 characters, and if more characters are entered, they will be automatically truncated. Additionally, all letters are automatically converted to uppercase.
 For example, if a player uses the command:
 ```
 /mightyracing name verstappen
