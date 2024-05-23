@@ -93,7 +93,7 @@ This is necessary to allow drivers to prepare before the start of the qualificat
 /mightyracing system racestatus racing [laps]
 ```
 
-In this mode, players compete lap after lap on the track. '[laps]' determines how many laps drivers need to complete. The scoreboard displays the positions of the drivers and how many laps and sectors they have completed (the more laps completed, the higher they are in the table). Additionally, the player with the fastest lap of the race is highlighted in purple, and when any driver sets the fastest lap, a message is displayed in the chat for all drivers to see.
+In this mode, drivers compete against each other on the track for several laps, the number of which is specified in '[laps]'. The scoreboard displays the positions of the drivers and how many laps and sectors they have completed (the more laps and sectors completed, the higher they are in the table). Additionally, the player with the fastest lap of the race is highlighted in purple, and when any driver sets the fastest lap, a message is displayed in the chat for all drivers to see.
 ```
 /mightyracing system racestatus racing 50
 ```
