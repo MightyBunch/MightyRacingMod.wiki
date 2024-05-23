@@ -16,6 +16,7 @@ Here, `[targets]` represents all players for whom you want the passage through t
 If you don't understand this or need more information, you can refer to the [Target Selectors](https://minecraft.fandom.com/wiki/Target_selectors) on the Minecraft Wiki.
 
 Please note that the designated area should be at least 4 blocks long, as a player moving at high speed might pass through the area too quickly, causing the command to not work.
+
 `[number]` indicates which sector you need to pass for your lap to be counted. This is done to prevent shortcutting the track. For example, if you set the number to 9, only when a player passes through all 9 sectors will their lap be counted. Conversely, if set to 1, passing through just 1 sector will suffice.
 
 So, the final command in the command block might look like this:
