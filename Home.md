@@ -140,7 +140,7 @@ In this mod, instead of real player usernames, 3-character nicknames are used, s
 /mightyracing name [name]
 ```
 
-Any player can use this command, unlike all other commands, it does not require special permissions. However, the player must be a driver to use it, and they can only do so during racestatus OFFLINE. `[name]` indicates the specific nickname to be assigned to the player. Nicknames cannot be shorter than 3 characters, and if more characters are entered, they will be automatically truncated. Additionally, all letters are automatically converted to uppercase.
+Any player can use this command, unlike all other commands, it does not require special permissions. However, the player must be a driver to use it, and they can only do so during racestatus OFFLINE. `[name]` indicates the specific nickname to be assigned to the player. This command does not require targets, as the player must enter this command themselves to change their own name. Nicknames cannot be shorter than 3 characters, and if more characters are entered, they will be automatically truncated. Additionally, all letters are automatically converted to uppercase.
 For example, if a player uses the command:
 ```
 /mightyracing name verstappen
