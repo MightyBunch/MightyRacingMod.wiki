@@ -66,7 +66,7 @@ This is the default mode where nothing happens.
 /mightyracing system racestatus practice [trackname]
 ```
 
-In this mode, players can practice driving around the track freely. The times set by players are saved across free practices, so when you stop it and start again, or stop server and start again, times will be loaded from memory. The scoreboard displays the best times of all drivers. '[trackname]' is the name of your track. It's necessary for the mod to distinguish times set on one track from times set on another.
+In this mode, players can practice driving around the track freely. The times set by players are saved across free practices, so when you stop it and start again, or stop server and start again, times will be loaded from memory. The scoreboard displays the best times of all drivers. '[trackname]' is the name of your track. After entering this command, all times set during practice will be associated with this track. It's necessary for the mod to distinguish times set on one track from times set on another.
 ```
 /mightyracing system racestatus practice Monza
 ```
