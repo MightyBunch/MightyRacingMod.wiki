@@ -1,6 +1,6 @@
 # Getting Started
 
-All commands for this mod start with `/mightyracing`.
+All commands for this mod start with `/mightyracing`, or you can use `/mr` shortcut.
 
 ## TRACK
 
@@ -17,11 +17,11 @@ If you don't understand this or need more information, you can refer to the [Tar
 
 Please note that the designated area should be at least 4 blocks long, as a player moving at high speed might pass through the area too quickly, causing the command to not work.
 
-`[number]` indicates which sector you need to pass for your lap to be counted. This is done to prevent shortcutting the track. For example, if you set the number to 9, only when a player passes through all 9 sectors will their lap be counted. Conversely, if set to 1, passing through just 1 sector will suffice.
+`[number]` indicates sector number, you need to go through all previous sectors for your lap to be counted. This is done to prevent shortcutting the track. For example, if you set the number to 10, only if a player who passed through 9 sector will get their lap counted. Conversely, if set to 2, passing through just 1 sector will suffice.
 
 So, the final command in the command block might look like this:
 ```
-/mightyracing track @a[dx=-18,dy=8,dz=-5] lap 9
+/mightyracing track @a[dx=-18,dy=8,dz=-5] lap 10
 ```
 
 Similarly, to create a sector, use the command:
@@ -41,9 +41,9 @@ To create the entry line for the pit lane, simply use the command for a sector b
 /mightyracing track @a[dx=19,dy=6,dz=7] pitentry 9
 ```
 
-To create the exit line, use the command for a lap but replace "lap" with "pitexit". It is recommended to place it near the start-finish line (just like pitentry and sector). Number indicates which sector you need to pass for your lap to be counted.
+To create the exit line, use the command for a lap but replace "lap" with "pitexit". It is recommended to place it near the start-finish line (just like pitentry and sector). Number is the same as in "lap" command.
 ```
-/mightyracing track @a[dx=19,dy=6,dz=7] pitexit 9
+/mightyracing track @a[dx=19,dy=6,dz=7] pitexit 10
 ```
 
 ## RACESTATUS
